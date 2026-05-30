@@ -1,0 +1,463 @@
+#! <?xml version="1.0" encoding="UTF-8" ?>
+#! <WORKSPACE
+#!   ARCGIS_COMPATIBILITY="ARCGIS_AUTO"
+#!   CATEGORY=""
+#!   DESCRIPTION="Auckland (inside) and Dunedin (outside) points clipped by NZ North Island polygon"
+#!   DOC_EXTENTS="1500 580"
+#!   DOC_TOP_LEFT="60 35"
+#!   EXPLICIT_BOOKMARK_ORDER="false"
+#!   FME_BUILD_NUM="26124"
+#!   LAST_SAVE_DATE=""
+#!   MULTI_WRITER_DATASET_ORDER="BY_ID"
+#!   SHOW_ANNOTATIONS="true"
+#!   SHOW_INFO_NODES="true"
+#!   TITLE="Clipper"
+#!   VIEW_POSITION="0 0"
+#!   WORKSPACE_VERSION="1"
+#!   ZOOM_SCALE="100"
+#! >
+#! <DATASETS>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="CSV"
+#!   DATASET="$(DestDataset_CSV)"
+#!   KEYWORD="CSV_1"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="0"
+#!   ATTR_CASE="ANY"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="false"
+#!   DEFLINE_TEMPLATE=""
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS=""
+#!   DEFLINE_PARMS=""
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS="*{}$&quot;"
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="DIRECTORY"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="26124"
+#!   COORDSYS=""
+#!   FANOUT_EXPRESSION="&lt;Unused&gt;"
+#!   FANOUT_GROUP="NO"
+#! />
+#! </DATASETS>
+#! <DATA_TYPES>
+#! </DATA_TYPES>
+#! <GEOM_TYPES>
+#! </GEOM_TYPES>
+#! <FEATURE_TYPES>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="inside_point"
+#!   FEATURE_TYPE_NAME="inside_point"
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="true"
+#!   IDENTIFIER="100"
+#!   FEAT_GEOMTYPE="fme_no_geom"
+#!   POSITION="1240 75"
+#!   BOUNDING_RECT="1240 75 200 71"
+#!   ORDER="1"
+#!   COLLAPSED="false"
+#!   KEYWORD="CSV_1"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#! >
+#!     <FEAT_ATTRIBUTE ATTR_NAME="name" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="geom_wkt" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="outside_point"
+#!   FEATURE_TYPE_NAME="outside_point"
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="true"
+#!   IDENTIFIER="101"
+#!   FEAT_GEOMTYPE="fme_no_geom"
+#!   POSITION="1240 200"
+#!   BOUNDING_RECT="1240 200 200 71"
+#!   ORDER="2"
+#!   COLLAPSED="false"
+#!   KEYWORD="CSV_1"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#! >
+#!     <FEAT_ATTRIBUTE ATTR_NAME="name" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="geom_wkt" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="remnant_point"
+#!   FEATURE_TYPE_NAME="remnant_point"
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="true"
+#!   IDENTIFIER="102"
+#!   FEAT_GEOMTYPE="fme_no_geom"
+#!   POSITION="1240 325"
+#!   BOUNDING_RECT="1240 325 200 71"
+#!   ORDER="3"
+#!   COLLAPSED="false"
+#!   KEYWORD="CSV_1"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#! >
+#!     <FEAT_ATTRIBUTE ATTR_NAME="name" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="geom_wkt" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="rejected_point"
+#!   FEATURE_TYPE_NAME="rejected_point"
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="true"
+#!   IDENTIFIER="103"
+#!   FEAT_GEOMTYPE="fme_no_geom"
+#!   POSITION="1240 450"
+#!   BOUNDING_RECT="1240 450 200 71"
+#!   ORDER="4"
+#!   COLLAPSED="false"
+#!   KEYWORD="CSV_1"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#! >
+#!     <FEAT_ATTRIBUTE ATTR_NAME="name" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="geom_wkt" ATTR_TYPE="char(255)" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#! </FEATURE_TYPE>
+#! </FEATURE_TYPES>
+#! <FMESERVER>
+#! <READER_DATASETS>
+#! </READER_DATASETS>
+#! <WRITER_DATASETS>
+#! <DATASET
+#!   NAME="CSV_1"
+#!   OVERRIDE="-CSV_1_DATASET"
+#!   DATASET="CSV_1/clipper"
+#! />
+#! </WRITER_DATASETS>
+#! </FMESERVER>
+#! <GLOBAL_PARAMETERS>
+#! <GLOBAL_PARAMETER
+#!   GUI_LINE="GUI DIRNAME DestDataset_CSV CSV_Files(*.csv)|*.csv|All_Files|* Destination CSV Folder:"
+#!   DEFAULT_VALUE="/tmp/clipper_output"
+#!   IS_STAND_ALONE="false"
+#! />
+#! </GLOBAL_PARAMETERS>
+#! <USER_PARAMETERS>
+#! <PARAMETER_INFO>
+#! </PARAMETER_INFO>
+#! </USER_PARAMETERS>
+#! <COMMENTS>
+#! </COMMENTS>
+#! <CONSTANTS>
+#! </CONSTANTS>
+#! <BOOKMARKS>
+#! </BOOKMARKS>
+#! <TRANSFORMERS>
+#! <TRANSFORMER
+#!   IDENTIFIER="1"
+#!   TYPE="Creator"
+#!   VERSION="7"
+#!   POSITION="100 100"
+#!   BOUNDING_RECT="100 100 220 71"
+#!   ORDER="10"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Creator"/>
+#!     <XFORM_PARM PARM_NAME="GEOMTYPE" PARM_VALUE="Geometry Object"/>
+#!     <XFORM_PARM PARM_NAME="GEOM" PARM_VALUE="&lt;?xml version=&quot;1.0&quot; encoding=&quot;US_ASCII&quot; standalone=&quot;no&quot; ?&gt;&lt;geometry dimension=&quot;2&quot;&gt;&lt;null/&gt;&lt;/geometry&gt;"/>
+#!     <XFORM_PARM PARM_NAME="NUM" PARM_VALUE="1"/>
+#!     <XFORM_PARM PARM_NAME="ATEND" PARM_VALUE="no"/>
+#!     <XFORM_PARM PARM_NAME="CRE_ATTR" PARM_VALUE="_creation_instance"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="2"
+#!   TYPE="AttributeCreator"
+#!   VERSION="11"
+#!   POSITION="440 100"
+#!   BOUNDING_RECT="440 100 280 71"
+#!   ORDER="20"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="AttributeCreator"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="3"
+#!   TYPE="Creator"
+#!   VERSION="7"
+#!   POSITION="100 275"
+#!   BOUNDING_RECT="100 275 220 71"
+#!   ORDER="30"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Creator_2"/>
+#!     <XFORM_PARM PARM_NAME="GEOMTYPE" PARM_VALUE="Geometry Object"/>
+#!     <XFORM_PARM PARM_NAME="GEOM" PARM_VALUE="&lt;?xml version=&quot;1.0&quot; encoding=&quot;US_ASCII&quot; standalone=&quot;no&quot; ?&gt;&lt;geometry dimension=&quot;2&quot;&gt;&lt;null/&gt;&lt;/geometry&gt;"/>
+#!     <XFORM_PARM PARM_NAME="NUM" PARM_VALUE="1"/>
+#!     <XFORM_PARM PARM_NAME="ATEND" PARM_VALUE="no"/>
+#!     <XFORM_PARM PARM_NAME="CRE_ATTR" PARM_VALUE="_creation_instance"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="4"
+#!   TYPE="AttributeCreator"
+#!   VERSION="11"
+#!   POSITION="440 275"
+#!   BOUNDING_RECT="440 275 280 71"
+#!   ORDER="40"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="AttributeCreator_2"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="5"
+#!   TYPE="Creator"
+#!   VERSION="7"
+#!   POSITION="100 450"
+#!   BOUNDING_RECT="100 450 220 71"
+#!   ORDER="50"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Creator_3"/>
+#!     <XFORM_PARM PARM_NAME="GEOMTYPE" PARM_VALUE="Geometry Object"/>
+#!     <XFORM_PARM PARM_NAME="GEOM" PARM_VALUE="&lt;?xml version=&quot;1.0&quot; encoding=&quot;US_ASCII&quot; standalone=&quot;no&quot; ?&gt;&lt;geometry dimension=&quot;2&quot;&gt;&lt;null/&gt;&lt;/geometry&gt;"/>
+#!     <XFORM_PARM PARM_NAME="NUM" PARM_VALUE="1"/>
+#!     <XFORM_PARM PARM_NAME="ATEND" PARM_VALUE="no"/>
+#!     <XFORM_PARM PARM_NAME="CRE_ATTR" PARM_VALUE="_creation_instance"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="6"
+#!   TYPE="AttributeCreator"
+#!   VERSION="11"
+#!   POSITION="440 450"
+#!   BOUNDING_RECT="440 450 280 71"
+#!   ORDER="60"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="AttributeCreator_3"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="7"
+#!   TYPE="Clipper"
+#!   VERSION="16"
+#!   POSITION="840 275"
+#!   BOUNDING_RECT="840 275 220 71"
+#!   ORDER="70"
+#!   COLLAPSED="false"
+#!   ENABLED="true"
+#!   PARMS_EDITED="true"
+#! >
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="Clipper"/>
+#!     <XFORM_PARM PARM_NAME="MULTIPLE_CLIPPERS" PARM_VALUE="YES"/>
+#!     <XFORM_PARM PARM_NAME="CLIPPERS_FIRST" PARM_VALUE="NO"/>
+#!     <XFORM_PARM PARM_NAME="OVERLAPPING_CLIPPERS" PARM_VALUE="CLIP_OUTSIDE"/>
+#!     <XFORM_PARM PARM_NAME="BOUNDARY_CASES" PARM_VALUE="INSIDE"/>
+#!     <XFORM_PARM PARM_NAME="INVALID_PARTS_HANDLING" PARM_VALUE="REJECT_WHOLE"/>
+#! </TRANSFORMER>
+#! </TRANSFORMERS>
+#! <FEAT_LINKS>
+#! <FEAT_LINK
+#!   IDENTIFIER="200"
+#!   SOURCE_NODE="1"
+#!   TARGET_NODE="2"
+#!   SOURCE_PORT_DESC="CREATED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="201"
+#!   SOURCE_NODE="3"
+#!   TARGET_NODE="4"
+#!   SOURCE_PORT_DESC="CREATED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="202"
+#!   SOURCE_NODE="5"
+#!   TARGET_NODE="6"
+#!   SOURCE_PORT_DESC="CREATED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="203"
+#!   SOURCE_NODE="2"
+#!   TARGET_NODE="7"
+#!   SOURCE_PORT_DESC="OUTPUT"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="204"
+#!   SOURCE_NODE="4"
+#!   TARGET_NODE="7"
+#!   SOURCE_PORT_DESC="OUTPUT"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="205"
+#!   SOURCE_NODE="6"
+#!   TARGET_NODE="7"
+#!   SOURCE_PORT_DESC="OUTPUT"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="206"
+#!   SOURCE_NODE="7"
+#!   TARGET_NODE="100"
+#!   SOURCE_PORT_DESC="INSIDE"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="207"
+#!   SOURCE_NODE="7"
+#!   TARGET_NODE="101"
+#!   SOURCE_PORT_DESC="OUTSIDE"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="208"
+#!   SOURCE_NODE="7"
+#!   TARGET_NODE="102"
+#!   SOURCE_PORT_DESC="REMNANTS"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="209"
+#!   SOURCE_NODE="7"
+#!   TARGET_NODE="103"
+#!   SOURCE_PORT_DESC="REJECTED"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.4,0.6,0.9,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! </FEAT_LINKS>
+#! <BREAKPOINTS>
+#! </BREAKPOINTS>
+#! </WORKSPACE>
+#    Command line: /opt/fme-form-2026.1/fme /home/marcus/vault/fme/workspaces/clipper.fmw
+#
+FME_PYTHON_VERSION 312
+ARCGIS_COMPATIBILITY ARCGIS_AUTO
+READER_TYPE NULL
+WRITER_TYPE CSV
+WRITER_KEYWORD CSV_1
+DEFAULT_MACRO DestDataset_CSV /tmp/clipper_output
+CSV_1_DATASET "$(DestDataset_CSV)"
+CSV_1_SEPARATOR ,
+CSV_1_FIELD_NAMES yes
+CSV_1_EXTENSION csv
+FACTORY_DEF * CreationFactory FACTORY_NAME CreateClipperNull CREATE_AT_END no OUTPUT FEATURE_TYPE _____clipper_null______ @Geometry(FROM_ENCODED_STRING,<lt>?xml<space>version=<quote>1.0<quote><space>encoding=<quote>US_ASCII<quote><space>standalone=<quote>no<quote><space>?<gt><lt>geometry<space>dimension=<quote>2<quote><gt><lt>null/<gt><lt>/geometry<gt>)
+FACTORY_DEF * TeeFactory FACTORY_NAME AttributeCreator INPUT FEATURE_TYPE _____clipper_null______ NUMBER_OF_COPIES 1 OUTPUT FEATURE_TYPE clipper_geom @SupplyAttributes(ENCODED,geom_wkt,POLYGON<space>((172<space>-38,<space>177<space>-38,<space>177<space>-34,<space>172<space>-34,<space>172<space>-38))) @OGCGeometry(from_attribute,wkt,geom_wkt)
+FACTORY_DEF * CreationFactory FACTORY_NAME CreateAucklandNull CREATE_AT_END no OUTPUT FEATURE_TYPE _____auck_null______ @Geometry(FROM_ENCODED_STRING,<lt>?xml<space>version=<quote>1.0<quote><space>encoding=<quote>US_ASCII<quote><space>standalone=<quote>no<quote><space>?<gt><lt>geometry<space>dimension=<quote>2<quote><gt><lt>null/<gt><lt>/geometry<gt>)
+FACTORY_DEF * TeeFactory FACTORY_NAME AttributeCreator_2 INPUT FEATURE_TYPE _____auck_null______ NUMBER_OF_COPIES 1 OUTPUT FEATURE_TYPE candidate_geom @SupplyAttributes(ENCODED,name,Auckland) @SupplyAttributes(ENCODED,geom_wkt,POINT<space>(174.76<space>-36.85)) @OGCGeometry(from_attribute,wkt,geom_wkt)
+FACTORY_DEF * CreationFactory FACTORY_NAME CreateDunedinNull CREATE_AT_END no OUTPUT FEATURE_TYPE _____dun_null______ @Geometry(FROM_ENCODED_STRING,<lt>?xml<space>version=<quote>1.0<quote><space>encoding=<quote>US_ASCII<quote><space>standalone=<quote>no<quote><space>?<gt><lt>geometry<space>dimension=<quote>2<quote><gt><lt>null/<gt><lt>/geometry<gt>)
+FACTORY_DEF * TeeFactory FACTORY_NAME AttributeCreator_3 INPUT FEATURE_TYPE _____dun_null______ NUMBER_OF_COPIES 1 OUTPUT FEATURE_TYPE candidate_geom @SupplyAttributes(ENCODED,name,Dunedin) @SupplyAttributes(ENCODED,geom_wkt,POINT<space>(170.50<space>-45.87)) @OGCGeometry(from_attribute,wkt,geom_wkt)
+FACTORY_DEF * ClipperFactory FACTORY_NAME Clipper INPUT CLIPPER FEATURE_TYPE clipper_geom INPUT CANDIDATE FEATURE_TYPE candidate_geom OUTPUT INSIDE FEATURE_TYPE inside_point OUTPUT OUTSIDE FEATURE_TYPE outside_point OUTPUT REMNANTS FEATURE_TYPE remnant_point OUTPUT REJECTED FEATURE_TYPE rejected_point
+CSV_1_DEF inside_point \
+name char(255) \
+geom_wkt char(255)
+CSV_1_DEF outside_point \
+name char(255) \
+geom_wkt char(255)
+CSV_1_DEF remnant_point \
+name char(255) \
+geom_wkt char(255)
+CSV_1_DEF rejected_point \
+name char(255) \
+geom_wkt char(255)

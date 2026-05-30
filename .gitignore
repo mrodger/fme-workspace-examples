@@ -1,0 +1,14 @@
+# FME recovery files — auto-created by Workbench on crash
+*.recover
+*.fmw.recover
+
+# FME log files
+*.log
+
+# FME temporary output during development
+/tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
